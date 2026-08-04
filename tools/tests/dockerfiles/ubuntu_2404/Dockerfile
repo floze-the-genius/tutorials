@@ -38,7 +38,7 @@ FROM base_image AS precice_dependencies
 USER root
 # Dependencies for preCICE and common dependencies for the tutorials/tests
 RUN apt-get -qq update && \
-    apt-get -qq -y install \
+    apt-get -y install \
         build-essential \
         software-properties-common \
         cmake \
