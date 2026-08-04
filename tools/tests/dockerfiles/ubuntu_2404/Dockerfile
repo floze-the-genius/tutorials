@@ -37,7 +37,7 @@ USER precice
 FROM base_image AS precice_dependencies
 USER root
 # Dependencies for preCICE and common dependencies for the tutorials/tests
-RUN apt-get -qq update && \
+RUN apt-get update && \
     apt-get -y install \
         build-essential \
         software-properties-common \
@@ -62,6 +62,7 @@ RUN apt-get -qq update && \
         wget \
         inotify-tools \
         libosmesa6
+
 # The following are dependencies of gmsh, needed by some tutorials
 RUN apt-get -qq update && \
     apt-get -qq install \
